@@ -15,7 +15,7 @@ As a Dealer, I want to monitor players actions (hit, stand, etc) and control the
 
 As a Dealer, I want to calculate payouts or wins based on the game's outcome.
 
-## **Players Interaction**
+## **Players Interaction (Players)**
 As a Player, I want to decide whether to "hit" (request another card) or "stand" (keep my current hand) based on my card total so that I can make the best decision to win the game.
 
 As a Player, I want to receive additional cards from the dealer when I request a "hit" so that I can try to improve my hand unless my hand total is 21 or close to 21.
