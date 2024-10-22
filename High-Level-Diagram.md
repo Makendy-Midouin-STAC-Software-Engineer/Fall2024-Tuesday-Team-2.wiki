@@ -7,7 +7,7 @@ The dealer starts the game and is in control of the deck of cards. The dealer de
 ## **Players**
 The player first has to make a bet based on the coins they have and would like to spend. After the cards are dealt they make decisions based on the cards they were dealt. The player is also in charge of calling hit or stand for themselves.
 
-# **Epic**
+# **Epics**
 ## **Dealer Management (Dealer)**
 As a Dealer, I want to deal two cards to each player at the beginning of the game so that the round can start according to Black Jack rules.
 
