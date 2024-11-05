@@ -14,6 +14,9 @@ Contains a list of Card objects, can shuffle the deck, and provide cards to the 
 Represents an individual card in the deck with attributes such as suit and value.
 # Interactions
 The Game class initializes a game by creating instances of Dealer, Deck, and multiple Player objects.
+
 The Dealer handles initial card dealing to each player and itself, monitors player actions (hit, stand), and controls the flow of the game.
+
 Players decide whether to hit or stand based on the cards they receive and their current hand total.
+
 Deck provides cards to the dealer and players throughout the game.
