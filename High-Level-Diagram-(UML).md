@@ -1,4 +1,6 @@
-[![UML.png](https://i.postimg.cc/258khr01/UML.png)](https://postimg.cc/CRXpVTT0)
+
+![UML diagram](https://github.com/user-attachments/assets/b4bd7478-cd29-42db-98cb-3f012df02ac9)
+
 # Class Descriptions
 ## Player Interface:
 Provides the basic actions any player can perform, like hitting, standing, placing a bet, receiving a card, getting the hand total, and calculating winnings.
